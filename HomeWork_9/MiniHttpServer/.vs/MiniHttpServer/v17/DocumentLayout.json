@@ -1,14 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "F:\\artem\\itis\\oris_fixed\\HomeWork_9\\MiniHttpServer\\",
+  "WorkspaceRootPath": "F:\\artem\\itis\\oris-hw1\\HomeWork_9\\MiniHttpServer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1507CA48-23FD-5A46-8759-08D9EAC52FC6}|MiniHttpServer\\MiniHttpServer.csproj|f:\\artem\\itis\\oris_fixed\\homework_9\\minihttpserver\\minihttpserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9F9DDD68-B8C3-5905-BDAD-F3DC6D86126C}|MiniHttpServer.ORM\\MiniHttpServer.ORM.csproj|f:\\artem\\itis\\oris-hw1\\homework_9\\minihttpserver\\minihttpserver.orm\\ormcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F9DDD68-B8C3-5905-BDAD-F3DC6D86126C}|MiniHttpServer.ORM\\MiniHttpServer.ORM.csproj|solutionrelative:minihttpserver.orm\\ormcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C859A5F3-FDAE-5C12-9233-3D249D9E9AF9}|MiniHttpServer.Framework\\MiniHttpServer.Framework.csproj|f:\\artem\\itis\\oris-hw1\\homework_9\\minihttpserver\\minihttpserver.framework\\httpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C859A5F3-FDAE-5C12-9233-3D249D9E9AF9}|MiniHttpServer.Framework\\MiniHttpServer.Framework.csproj|solutionrelative:minihttpserver.framework\\httpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1507CA48-23FD-5A46-8759-08D9EAC52FC6}|MiniHttpServer\\MiniHttpServer.csproj|f:\\artem\\itis\\oris-hw1\\homework_9\\minihttpserver\\minihttpserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1507CA48-23FD-5A46-8759-08D9EAC52FC6}|MiniHttpServer\\MiniHttpServer.csproj|solutionrelative:minihttpserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C859A5F3-FDAE-5C12-9233-3D249D9E9AF9}|MiniHttpServer.Framework\\MiniHttpServer.Framework.csproj|f:\\artem\\itis\\oris_fixed\\homework_9\\minihttpserver\\minihttpserver.framework\\httpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C859A5F3-FDAE-5C12-9233-3D249D9E9AF9}|MiniHttpServer.Framework\\MiniHttpServer.Framework.csproj|solutionrelative:minihttpserver.framework\\httpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2E71FF63-1EE6-5139-B6C1-49B2F9053BF4}|MiniHttpServer.ORM.UnitTests\\MiniHttpServer.ORM.UnitTests.csproj|f:\\artem\\itis\\oris-hw1\\homework_9\\minihttpserver\\minihttpserver.orm.unittests\\ormcontexttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E71FF63-1EE6-5139-B6C1-49B2F9053BF4}|MiniHttpServer.ORM.UnitTests\\MiniHttpServer.ORM.UnitTests.csproj|solutionrelative:minihttpserver.orm.unittests\\ormcontexttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,11 +34,36 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrmContext.cs",
+              "DocumentMoniker": "F:\\artem\\itis\\oris-hw1\\HomeWork_9\\MiniHttpServer\\MiniHttpServer.ORM\\OrmContext.cs",
+              "RelativeDocumentMoniker": "MiniHttpServer.ORM\\OrmContext.cs",
+              "ToolTip": "F:\\artem\\itis\\oris-hw1\\HomeWork_9\\MiniHttpServer\\MiniHttpServer.ORM\\OrmContext.cs",
+              "RelativeToolTip": "MiniHttpServer.ORM\\OrmContext.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T10:20:10.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrmContextTests.cs",
+              "DocumentMoniker": "F:\\artem\\itis\\oris-hw1\\HomeWork_9\\MiniHttpServer\\MiniHttpServer.ORM.UnitTests\\OrmContextTests.cs",
+              "RelativeDocumentMoniker": "MiniHttpServer.ORM.UnitTests\\OrmContextTests.cs",
+              "ToolTip": "F:\\artem\\itis\\oris-hw1\\HomeWork_9\\MiniHttpServer\\MiniHttpServer.ORM.UnitTests\\OrmContextTests.cs",
+              "RelativeToolTip": "MiniHttpServer.ORM.UnitTests\\OrmContextTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T10:00:34.939Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "HttpServer.cs",
-              "DocumentMoniker": "F:\\artem\\itis\\oris_fixed\\HomeWork_9\\MiniHttpServer\\MiniHttpServer.Framework\\HttpServer.cs",
+              "DocumentMoniker": "F:\\artem\\itis\\oris-hw1\\HomeWork_9\\MiniHttpServer\\MiniHttpServer.Framework\\HttpServer.cs",
               "RelativeDocumentMoniker": "MiniHttpServer.Framework\\HttpServer.cs",
-              "ToolTip": "F:\\artem\\itis\\oris_fixed\\HomeWork_9\\MiniHttpServer\\MiniHttpServer.Framework\\HttpServer.cs",
+              "ToolTip": "F:\\artem\\itis\\oris-hw1\\HomeWork_9\\MiniHttpServer\\MiniHttpServer.Framework\\HttpServer.cs",
               "RelativeToolTip": "MiniHttpServer.Framework\\HttpServer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -39,13 +72,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "F:\\artem\\itis\\oris_fixed\\HomeWork_9\\MiniHttpServer\\MiniHttpServer\\Program.cs",
+              "DocumentMoniker": "F:\\artem\\itis\\oris-hw1\\HomeWork_9\\MiniHttpServer\\MiniHttpServer\\Program.cs",
               "RelativeDocumentMoniker": "MiniHttpServer\\Program.cs",
-              "ToolTip": "F:\\artem\\itis\\oris_fixed\\HomeWork_9\\MiniHttpServer\\MiniHttpServer\\Program.cs",
+              "ToolTip": "F:\\artem\\itis\\oris-hw1\\HomeWork_9\\MiniHttpServer\\MiniHttpServer\\Program.cs",
               "RelativeToolTip": "MiniHttpServer\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-17T09:34:02.299Z",
               "EditorCaption": ""
